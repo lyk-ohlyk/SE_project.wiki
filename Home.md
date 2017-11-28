@@ -13,5 +13,6 @@ Welcome to the SE_Project wiki!
     success:function(data) {}
 });`
 实在是不懂它的意思，还要logout再去访问course页面？
+
 现在就是不能很好的处理这个重定向的问题。
 
