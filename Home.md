@@ -4,14 +4,19 @@ Welcome to the SE_Project wiki!
 ### 模拟登陆
 向学校的登陆页面发送post请求（含账号、密码），将返回的cookie保存，以后的访问就用这个cookie加进请求就行了。
 但现在的问题是要访问课程网站，它进入801页面(sep.ucas.ac.cn/portal/site/16/801)后，会执行一个重定向的过程，代码是这个：
+
 `ESPN_refresh=window.setTimeout(function(){window.location.href='http://course.ucas.ac.cn/portal/plogin?Identity=4a7e7312-3638-434d-9060-f440eba61507&roleId=801'},0);`
 
 然后网页的cookie就变了。值得一提的是，801页面还有这么一段
-`$.ajax({
-    url:"http://course.ucas.ac.cn/portal/logout",
-    async: true,
-    success:function(data) {}
-});`
+`$.ajax({`
+
+`    url:"http://course.ucas.ac.cn/portal/logout",`
+
+`    async: true,`
+
+`    success:function(data) {}`
+
+`});`
 实在是不懂它的意思，还要logout再去访问course页面？
 
 现在就是不能很好的处理这个重定向的问题。
