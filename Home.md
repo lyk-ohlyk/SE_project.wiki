@@ -8,6 +8,7 @@ Welcome to the SE_Project wiki!
 `ESPN_refresh=window.setTimeout(function(){window.location.href='http://course.ucas.ac.cn/portal/plogin?Identity=4a7e7312-3638-434d-9060-f440eba61507&roleId=801'},0);`
 
 然后网页的cookie就变了。值得一提的是，801页面还有这么一段
+
 `$.ajax({`
 
 `    url:"http://course.ucas.ac.cn/portal/logout",`
@@ -17,6 +18,7 @@ Welcome to the SE_Project wiki!
 `    success:function(data) {}`
 
 `});`
+
 实在是不懂它的意思，还要logout再去访问course页面？
 
 现在就是不能很好的处理这个重定向的问题。
