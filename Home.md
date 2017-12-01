@@ -39,4 +39,11 @@ logout不用管，原先不能正确重定向的问题在于虽然我们的reque
 #bug报告
 不知道干了什么，rails s出问题：
 
-`Missing helper file helpers/c:/users/atu/documents/git_hub/se_project/app/helpers/application_helper.rb_helper.rb`
+`Missing helper file helpers/c:/users/atu/documents/git_hub/se_project/app/helpers/application_helper.rb_helper.rb
+AbstractController::Helpers::MissingHelperError (Missing helper file helpers/c:/
+users/atu/documents/git_hub/se_project/app/helpers/application_helper.rb_helper.
+rb):
+
+app/controllers/application_controller.rb:1:in `<top (required)>'
+app/controllers/users_controller.rb:1:in `<top (required)>'
+`
