@@ -35,3 +35,8 @@ logout不用管，原先不能正确重定向的问题在于虽然我们的reque
 `uri.query = URI.encode_www_form(params)`
 
 这样就可以进入课程网站了！
+
+#bug报告
+不知道干了什么，rails s出问题：
+
+`Missing helper file helpers/c:/users/atu/documents/git_hub/se_project/app/helpers/application_helper.rb_helper.rb`
