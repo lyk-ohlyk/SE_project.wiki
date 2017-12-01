@@ -19,8 +19,10 @@ Welcome to the SE_Project wiki!
 -------------------12月1日更新-------------------
 logout不用管，原先不能正确重定向的问题在于虽然我们的request header对了，但还有query string需要加在请求里。
 在代码中是这么一段
-`params = extract_param(url)  
+`params = extract_param(url) 
+ 
  uri = URI.parse(url)  
+
  uri.query = URI.encode_www_form(params)
 `
 这样就可以进入课程网站了！
