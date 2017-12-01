@@ -7,7 +7,7 @@ Welcome to the SE_Project wiki!
 `ESPN_refresh=window.setTimeout(function(){window.location.href='http://course.ucas.ac.cn/portal/plogin?Identity=4a7e7312-3638-434d-9060-f440eba61507&roleId=801'},0);`
 
 然后网页的cookie就变了。值得一提的是，801页面还有这么一段
-`$.ajax({  <br>
+`$.ajax({
     url:"http://course.ucas.ac.cn/portal/logout",
     async: true,
     success:function(data) {}
@@ -19,6 +19,9 @@ Welcome to the SE_Project wiki!
 -------------------12月1日更新-------------------
 logout不用管，原先不能正确重定向的问题在于虽然我们的request header对了，但还有query string需要加在请求里。
 在代码中是这么一段
-`params = extract_param(url)\n
+`params = extract_param(url)
+
             uri = URI.parse(url)
+
             uri.query = URI.encode_www_form(params)`
+这样就可以进入课程网站了！
