@@ -11,9 +11,7 @@ Welcome to the SE_Project wiki!
 
 `$.ajax({`
 
-`    url:"http://course.ucas.ac.cn/portal/logout",`
-
-`    async: true,`
+`    url:"http://course.ucas.ac.cn/portal/logout",<br/>async: true,`
 
 `    success:function(data) {}`
 
