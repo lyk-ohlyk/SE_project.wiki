@@ -35,3 +35,5 @@ AbstractController::Helpers::MissingHelperError`  <br/>
 rb):`
 `app/controllers/application_controller.rb:1:in <top (required)>`<br />
 `app/controllers/users_controller.rb:1:in <top (required)>`
+
+#bug已解决，是因为我的电脑里装了两个ruby，用github开启command页面默认的ruby版本太低，用Command Prompt with Ruby and Rails开命令窗就行。
